@@ -28,4 +28,4 @@ Every lab follows [LAB_TEMPLATE.md](LAB_TEMPLATE.md): scenario, architecture dia
 - From Phase 2, every lab includes its infrastructure code (Azure CLI, Bicep or Terraform).
 
 ## About me
-https://www/linkedin.com/puveneswaran-t)
+https://www.linkedin.com/in/puveneswaran-t/
