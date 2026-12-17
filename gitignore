@@ -1,0 +1,49 @@
+# --- Keys and certificates (never commit) ---
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.cer
+*.ppk
+id_rsa*
+id_ed25519*
+
+# --- Secrets and environment files ---
+.env
+.env.*
+*.secret
+secrets.*
+*.publishsettings
+*credentials*
+azureauth.json
+
+# --- Terraform ---
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# --- Bicep / ARM build output ---
+*.parameters.local.json
+
+# --- Azure CLI local config ---
+.azure/
+
+# --- Unredacted screenshots: keep originals out, commit only redacted copies ---
+screenshots/raw/
+*-unredacted.*
+
+# --- OS and editor clutter ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
