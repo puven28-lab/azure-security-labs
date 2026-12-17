@@ -18,7 +18,7 @@ Status: ⬜ planned · 🟨 in progress · ✅ done
 
 ## How each lab is documented
 
-Every lab follows [LAB_TEMPLATE.md](LAB_TEMPLATE.md): scenario, architecture diagram, what I built, **security decisions**, admin and operations, validation, cleanup and cost, lessons learned.
+Every lab follows [LAB_TEMPLATE.md](LAB_TEMPLATE.md): scenario, architecture diagram, what I built, security decisions, admin and operations, validation, cleanup and cost, lessons learned.
 
 ## Repo rules I follow
 
