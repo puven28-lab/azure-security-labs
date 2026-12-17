@@ -6,7 +6,7 @@ Hands-on labs built in my own Azure subscription. Each lab starts from a busines
 
 | # | Lab | Scenario | Skills shown | Status |
 |---|---|---|---|---|
-| 00 | [Cost guardrails](labs/lab-00-cost-safety/) | Stop a test subscription from producing surprise bills | Budgets, alerts, Cost analysis | ⬜ |
+| 00 | [Cost guardrails](labs/lab-00-cost-guardrails/) | Stop a test subscription from producing surprise bills | Budgets, alerts, Cost analysis | ⬜ |
 | 01 | [Resource organisation](labs/lab-01-resource-group/) | Keep a team's resources findable and safe from accidental deletion | Resource groups, tags, locks | ⬜ |
 | 02 | [Network segmentation](labs/lab-02-vnet-subnets/) | Separate a web tier from a data tier | VNets, subnets, address planning | ⬜ |
 | 03 | [Traffic filtering](labs/lab-03-nsg/) | Allow web traffic, block admin ports from the internet | NSGs, rule priority, least privilege | ⬜ |
