@@ -1,4 +1,4 @@
-# Lab 1: Resource Organisation
+# Lab 01: Resource Organisation
 
 ## Scenario
 The team is creating a resource group to apply policies, to track
