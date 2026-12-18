@@ -32,7 +32,7 @@ BNM Risk Management in Technology, latency and data residency for Malaysian user
 4. Lock: Applied nodelete lock to prevent accidental deletion by anyone
 - NoDelete - allowed to read and modify only. Deletion not allowed
 - ReadOnly - allowed to read only and no modification or deletion.
-Additional: RBAC control who can perform an action. A lock guards against
+- Additional: RBAC control who can perform an action. A lock guards against
 mistakes and not against unauthorised people.
 
 ## Validation
