@@ -15,8 +15,6 @@ Before deploying we need early warning on the spending within our planned budget
 1. Budget is not more than $10 Monthly, so any spending above that means
 something was left running.
 2. Forecasted 100% to ensure we get the alert before it reached $10. 
-3. A budget only alerts and does not stop spending.
-The real control is deleting resource group after each lab.
 
 ## Validation
 
