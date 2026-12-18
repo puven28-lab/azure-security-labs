@@ -9,8 +9,8 @@ deletion.
 
 ## What I built
 1. I have created a resource group under Azure Lab Subscription 1.
-Resource group name: rg-lab01-eus2
-Region: East US 2
+- Resource group name: rg-lab01-eus2
+- Region: East US 2
 2. I have added 4 tags 
 - deleteAfter: 2026-12-23
 - env: lab
