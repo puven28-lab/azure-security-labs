@@ -47,7 +47,7 @@ Resource group is free for now. The locks stays till 23rd December because it wi
 
 ## Lessons learned
 1. 2 resource group was left unused.
-Fix: Deleted the resource group to prevent cost leak.
+- Fix: Deleted the resource group to prevent cost leak.
 2. Lock is under Settings to activate it
 3. Tags are not inherited by resource inside the group.
 
