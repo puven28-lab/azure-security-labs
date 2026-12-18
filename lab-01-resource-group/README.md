@@ -2,7 +2,7 @@
 
 ## Scenario
 The team is creating a resource group to apply policies, to track
-spending cost and prevent accidental deletion. We are setting up This
+spending cost and prevent accidental deletion. We are setting up this
 to ensure we can apply policies on group level and track the spendings
 more efficiently while keeping the resource group safe from accidental
 deletion.
