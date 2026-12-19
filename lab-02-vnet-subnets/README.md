@@ -22,7 +22,7 @@ networks ill peer.
 2. /24 subnets with 251 usable IPs
 3. Enable private network for subnets as security safeguards so resources dont get
 uncontrolled outbound internet access.
-4. Separated app and data creates security bounday where NSG will be deployed.
+4. Separated app and data creates security bounday where NSG will be enforced.
 
 
 ## Cleanup and cost
