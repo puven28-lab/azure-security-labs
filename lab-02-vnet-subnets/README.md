@@ -8,9 +8,9 @@ NSG will be used to limit lateral movement.
 
 
 ## What I built
-[vnet-lab-eus2] - 10.0.0.0/16 | Doesnt reserve IP | Subnet reserves 5 per subnet
-[snet-app] - 10.0.1.0/24 | Reserved .0-.3, .255 [10.0.1.0 - 10.0.1.255]
-[snet-data] - 10.0.2.0/24 | Reserved .0-.3, .255 [10.0.2.0 - 10.0.2.255]
+- [vnet-lab-eus2] - 10.0.0.0/16 | Doesnt reserve IP | Subnet reserves 5 per subnet
+- [snet-app] - 10.0.1.0/24 | Reserved .0-.3, .255 [10.0.1.0 - 10.0.1.255]
+- [snet-data] - 10.0.2.0/24 | Reserved .0-.3, .255 [10.0.2.0 - 10.0.2.255]
 - .0 - Network IP
 - .1 - Default Gateway
 - .2 & .3 - Azure DNS
