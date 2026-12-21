@@ -28,6 +28,6 @@ something was left running.
 ## Lessons learned
 1. Creating the alerts failed with:
    "Action group or at least one email address is required for all budget threshold (% OF BUDGET)."
-Fix: added my email under Alert recipients (email). Without a recipient, a budget alert reaches nobody.
+- Fix: added my email under Alert recipients (email). Without a recipient, a budget alert reaches nobody.
 
 ![Missing email error](03-email-error.png)
