@@ -37,16 +37,16 @@ uncontrolled outbound internet access.
 
 
 ## Lessons learned
-What went wrong: CIDR calculation where i counted reserved IPs from .1
-Cause:I didn't link the prefix to host bits
-Fix: Used https://mxtoolbox.com/SubnetCalculator.aspx to calculate the exact IP address and range.
+- What went wrong: CIDR calculation where i counted reserved IPs from .1
+- Cause:I didn't link the prefix to host bits
+- Fix: Used https://mxtoolbox.com/SubnetCalculator.aspx to calculate the exact IP address and range.
 
-The security tabs has paid services on which was added to subnets. I 
+- The security tabs has paid services on which was added to subnets. I 
 disabled them and now check the review page before deploy.
 
-Private subnets removes all outbound internet access and NAT gateway adds back.
+- Private subnets removes all outbound internet access and NAT gateway adds back.
 
-Subnets in vnet route to each other by default.Segmentation becomes isolation
+- Subnets in vnet route to each other by default.Segmentation becomes isolation
 when NSG is enforced.
 
 
