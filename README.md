@@ -25,7 +25,6 @@ Every lab follows [LAB_TEMPLATE.md](LAB_TEMPLATE.md): scenario, architecture dia
 - No secrets, keys, subscription IDs, tenant IDs, emails or IP addresses, ever. Screenshots are redacted.
 - `.gitignore` blocks key files, Terraform state and `.env` files.
 - Commits are made while I work, not in one push at the end.
-- From Phase 2, every lab includes its infrastructure code (Azure CLI, Bicep or Terraform).
 
 ## About me
 https://www.linkedin.com/in/puveneswaran-t/
