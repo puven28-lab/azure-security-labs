@@ -1,7 +1,7 @@
 # Lab 4: Secure VM Access
 
 ## Scenario
-Team needs to create a secure VM where only addmin can communicate to the VM via SSH in Linux Protocol. No public IP should be set and only communication
+Team needs to create a secure VM where only admin can communicate to the VM via SSH in Linux Protocol. No public IP should be set and only communication
 through private network. snet-data only can be accessible via snet-app via port 1433 to access microsoft SQL server. This VM only can be accessible
 via Bastion Host
 
