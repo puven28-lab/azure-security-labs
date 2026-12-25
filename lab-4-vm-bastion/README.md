@@ -23,17 +23,29 @@ Running VMs are charged based on compute power and will be deleted after this la
 
 
 ## Validation
+**1. Created vm-app-eus2**
 ![vm-app-eus2 created](01_vm_created.png)
+**2. Downloaded and saved admin private key locally.**
 ![Private Key Downloaded](02_downloaded_PK.png)
-![NSG Custom Rules](03_vm_connected.png)
+**3. Connected vm-app-eus2 via Bastion.**
+![VM Connected](03_vm_connected.png)
+**4. Checked connection path using echo $SSH_CONNECTION [Bastion IP - 168.63.129.16 56117 | vm-app-eus2 IP 10.0.1.4 22]**
 ![Bastion Connection](04_bastion_connection.png)
+**5. Private IP and Resource Group confirmation for vm-data-eus2**
 ![IP Address Confirmation](05_ip_address_Confirmation.png)
+**6. Rule 100 and Rule 200 connection testing from vm-data-us2 to vm-app-eus2**
 ![NSG Rules](06_rule_100_and_200.png)
+**7. Run Command Script to check connection from vm-data-eus2  to vm-data-eus2 before NSG.**
 ![VM Data connection to VM App Before NSG](07_data_VM_reach_SSH_on_VM_app.png)
+**8. Tested Outbound connection from vm-app-eus2- Result: Connection Timed out**
 ![Outbound connection test](08_test_outbound_internet.png)
+**9. Created NSG Rule for vm-app-eus2.**
 ![Enforced NSG on VM App](09_nsg_snet_app_created.png)
+**10. Enforced NSG Rule to snet-app**
 ![Associated NSG rules to snet_app](10_nsg_associate_snet_app.png)
+**11. Run Command Script to check connection from vm-data-eus2  to vm-data-eus2 after NSG is enforced.**
 ![Created Rules](11_rule_100_and_rule_200_checked_on_snet_data.png)
+12. Checked connection path using echo $SSH_CONNECTION and exited VM
 ![Connected successfuly via Bastion](12_snet_app_through_bastion_with_nsg.png)
 
 
