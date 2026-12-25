@@ -90,3 +90,4 @@ Hop 1: Browser to Azure Portal over HTTPS 443 after signed in.
 Hop 2: Bastion to VM's private IP (10.0.1.4) over SSH 22.
 6. if snet-data is compromised and it can reach snet-app and anything inside the subnet.
 This gives the attacker a lateral movement in gaining the access.
+7. I wanted B1s a small and cheap size but Azure doesnt offer the size for my subscription in the region i choose. I didn't  changed the region because a VM must be in the same region as its VNet. So moving region will cost me time in rebuilding it. I chose Standard_D2als_v6 at about $0.08 an hour. I controlled the cost with auto-shutdown and by deallocating. Moving forward to check the sizes before choosing a region.
