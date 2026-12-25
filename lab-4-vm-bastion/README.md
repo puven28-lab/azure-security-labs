@@ -23,41 +23,64 @@ Running VMs are charged based on compute power and will be deleted after this la
 
 
 ## Validation
-**1. Created vm-app-eus2**
+**1. Created `vm-app-eus2`**
+
 ![vm-app-eus2 created](01_vm_created.png)
 
-**2. Downloaded and saved admin private key locally.**
-![Private Key Downloaded](02_downloaded_PK.png)
+**2. Downloaded the admin private key and saved it locally**
 
-**3. Connected vm-app-eus2 via Bastion.**
-![VM Connected](03_vm_connected.png)
+![Private key downloaded](02_downloaded_PK.png)
 
-**4. Checked connection path using echo $SSH_CONNECTION [Bastion IP - 168.63.129.16 56117 | vm-app-eus2 IP 10.0.1.4 22]**
-![Bastion Connection](04_bastion_connection.png)
+**3. Connected to `vm-app-eus2` through Bastion**
 
-**5. Private IP and Resource Group confirmation for vm-data-eus2**
-![IP Address Confirmation](05_ip_address_Confirmation.png)
+![Connected to the VM through Bastion](03_vm_connected.png)
 
-**6. Rule 100 and Rule 200 connection testing from vm-data-us2 to vm-app-eus2**
-![NSG Rules](06_rule_100_and_200.png)
+**4. Checked the connection path with `echo $SSH_CONNECTION`: Bastion (`168.63.129.16`) to `vm-app-eus2` (`10.0.1.4`) on port 22**
 
-**7. Run Command Script to check connection from vm-data-eus2  to vm-data-eus2 before NSG.**
-![VM Data connection to VM App Before NSG](07_data_VM_reach_SSH_on_VM_app.png)
+![Bastion connection path](04_bastion_connection.png)
 
-**8. Tested Outbound connection from vm-app-eus2- Result: Connection Timed out**
-![Outbound connection test](08_test_outbound_internet.png)
+**5. Confirmed the private IP and resource group of `vm-data-eus2`**
 
-**9. Created NSG Rule for vm-app-eus2.**
-![Enforced NSG on VM App](09_nsg_snet_app_created.png)
+![vm-data-eus2 private IP and resource group](05_ip_address_Confirmation.png)
 
-**10. Enforced NSG Rule to snet-app**
-![Associated NSG rules to snet_app](10_nsg_associate_snet_app.png)
+### Tests before the NSG on snet-app
 
-**11. Run Command Script to check connection from vm-data-eus2  to vm-data-eus2 after NSG is enforced.**
-![Created Rules](11_rule_100_and_rule_200_checked_on_snet_data.png)
+**6. Lab 3 NSG test, from `vm-app-eus2` to `vm-data-eus2`: port 1433 refused (allowed by the NSG, but no database is running), port 22 timed out (blocked)**
 
-12. Checked connection path using echo $SSH_CONNECTION and exited VM
-![Connected successfuly via Bastion](12_snet_app_through_bastion_with_nsg.png)
+![Lab 3 NSG test on ports 1433 and 22](06_rule_100_and_200.png)
+
+**7. SSH test from `vm-data-eus2` to `vm-app-eus2`: succeeded**
+
+![SSH reachable before the NSG](07_data_VM_reach_SSH_on_VM_app.png)
+
+**8. Outbound internet test from `vm-app-eus2`: timed out**
+
+![Outbound internet test](08_test_outbound_internet.png)
+
+### Applying the NSG
+
+**9. Created `nsg-snet-app`**
+
+![nsg-snet-app created](09_nsg_snet_app_created.png)
+
+**10. Added rule 100 (allow Bastion on port 22) and rule 200 (deny the VNet)**
+
+![Inbound rules 100 and 200](09b_nsg_snet_app_rules.png)
+
+**11. Associated `nsg-snet-app` with `snet-app`**
+
+![NSG associated with snet-app](10_nsg_associate_snet_app.png)
+
+### Tests after the NSG on snet-app
+
+**12. SSH test from `vm-data-eus2` to `vm-app-eus2`: timed out**
+
+![SSH blocked after the NSG](11_rule_100_and_rule_200_checked_on_snet_data.png)
+
+**13. New Bastion login to `vm-app-eus2`: still works**
+
+![Bastion login after the NSG](12_snet_app_through_bastion_with_nsg.png)
+
 
 ## Lessons learned
 1. Admins who needs to communicate via SSH in Linux protocol. If SSH open, there will be continous bot scans and brute force login attempts.
