@@ -19,7 +19,9 @@ via Bastion Host
 3. I added an NSG to snet-app to prevent lateral movement from a compromised VM, while still allowing Bastion. 
 
 ## Cleanup and cost
-Running VMs are charged based on compute power and will be deleted after this lab to save cost.
+1. Running VMs are charged based on compute power and will be deleted after this lab to save cost.
+2. VMs are deleted and checked.
+3. Locks are enforced back.
 
 
 ## Validation
