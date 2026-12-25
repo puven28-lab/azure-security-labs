@@ -15,7 +15,7 @@ via Bastion Host
 
 ## Security decisions
 1. I used Bastion instead of a public IP, so hackers cant scan the VM or try brute-force logins on port 22 from the internet.
-2. I used SSH key instead of a password. The private key never leaves my laptop, while a password is sent over a server are exposed to risk of being guessed.
+2. I used SSH key instead of a password. The private key never send to the VM, while a password is sent over a server are exposed to risk of being guessed.
 3. I added an NSG to snet-app to prevent lateral movement from a compromised VM, while still allowing Bastion. 
 
 ## Cleanup and cost
@@ -85,6 +85,6 @@ Running VMs are charged based on compute power and will be deleted after this la
 4. Private key leaks will give access to attacker to impersonate in gaining vm's access.
 5. How Bastion let me in when the VM has no public IP.
 Hop 1: Browser to Azure Portal over HTTPS 443 after signed in.
-Hop 2: Bastion to VM's private IP (10.0.0.0/16) over SSH 22 
+Hop 2: Bastion to VM's private IP (10.0.1.4) over SSH 22.
 6. if snet-data is compromised and it can reach snet-app and anything inside the subnet.
 This gives the attacker a lateral movement in gaining the access.
