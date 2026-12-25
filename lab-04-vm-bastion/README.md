@@ -20,8 +20,9 @@ via Bastion Host
 
 ## Cleanup and cost
 1. Running VMs are charged based on compute power and will be deleted after this lab to save cost.
-2. VMs are deleted and checked.
-3. Locks are enforced back.
+2. I deleted vm-data-eus2 and vm-app-eus2 with their disks, because a deallocated VM still pays for its disk.
+4. I checked that no disks were left.
+5. I put the lock back to protect the VNet and NSGs, which I kept because its free.
 
 
 ## Validation
