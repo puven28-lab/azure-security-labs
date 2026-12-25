@@ -10,7 +10,7 @@ Hands-on labs built in my own Azure subscription. Each lab starts from a busines
 | 01 | [Resource organisation](lab-01-resource-group/) | Keep a team's resources findable and safe from accidental deletion | Resource groups, tags, locks | ✅ |
 | 02 | [Network segmentation](lab-02-vnet-subnets/) | Separate a web tier from a data tier | VNets, subnets, address planning | ✅ |
 | 03 | [Traffic filtering](lab-03-nsg/) | Allow web traffic, block admin ports from the internet | NSGs, rule priority, least privilege | ✅ |
-| 04 | [Secure VM access](lab-04-vm-bastion/) | Let admins manage a server that has no internet exposure | VMs, Bastion, SSH keys, no public IP | 🟨 |
+| 04 | [Secure VM access](lab-04-vm-bastion/) | Let admins manage a server that has no internet exposure | VMs, Bastion, SSH keys, no public IP | ✅ |
 | 05 | [Private storage](labs/lab-05-storage-access/) | Share a file with a partner for one hour only | Storage firewall, private containers, SAS, encryption | 🟨 |
 | 06 | [Least-privilege access](labs/lab-06-rbac/) | Give an auditor view-only access | Entra ID, RBAC, scope | ⬜ |
 
