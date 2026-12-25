@@ -28,13 +28,13 @@ Running VMs are charged based on compute power and will be deleted after this la
 ![NSG Custom Rules](03_vm_connected.png)
 ![Bastion Connection](04_bastion_connection.png)
 ![IP Address Confirmation](05_ip_address_Confirmation.png)
-![NSG Rules](06_rule_100_and_200)
-![VM Data connection to VM App Before NSG](07_data_VM_reach_SSH_on_VM_app)
-![Outbound connection test](08_test_outbound_internet)
-![Enforced NSG on VM App](09_nsg_snet_app_created)
-![Associated NSG rules to snet_app](10_nsg_associate_snet_app)
-![Created Rules](11_rule_100_and_rule_200_checked_on_snet_data)
-![Connected successfuly via Bastion](12_snet_app_through_bastion_with_nsg)
+![NSG Rules](06_rule_100_and_200.png)
+![VM Data connection to VM App Before NSG](07_data_VM_reach_SSH_on_VM_app.png)
+![Outbound connection test](08_test_outbound_internet.png)
+![Enforced NSG on VM App](09_nsg_snet_app_created.png)
+![Associated NSG rules to snet_app](10_nsg_associate_snet_app.png)
+![Created Rules](11_rule_100_and_rule_200_checked_on_snet_data.png)
+![Connected successfuly via Bastion](12_snet_app_through_bastion_with_nsg.png)
 
 
 ## Lessons learned
