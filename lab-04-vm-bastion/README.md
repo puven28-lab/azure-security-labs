@@ -67,17 +67,13 @@ Running VMs are charged based on compute power and will be deleted after this la
 
 ![Inbound rules 100 and 200](10_nsg_associate_snet_app.png)
 
-**11. Added rule 100 (allow Bastion on port 22) and rule 200 (deny the VNet)`**
-
-![NSG associated with snet-app](11_rule_100_and_rule_200_checked_on_snet_data.png)
-
 ### Tests after the NSG on snet-app
 
-**12. SSH test from `vm-data-eus2` to `vm-app-eus2`: timed out**
+**11. SSH test from `vm-data-eus2` to `vm-app-eus2`: timed out**
 
 ![SSH blocked after the NSG](11_rule_100_and_rule_200_checked_on_snet_data.png)
 
-**13. New Bastion login to `vm-app-eus2`: still works**
+**12. New Bastion login to `vm-app-eus2`: still works**
 
 ![Bastion login after the NSG](12_snet_app_through_bastion_with_nsg.png)
 
