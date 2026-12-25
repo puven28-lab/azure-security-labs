@@ -37,7 +37,7 @@ mistakes and not against unauthorised people.
 
 ## Validation
 
-![Resource Group Reviewed](01-review-create_.png)
+![Resource Group Reviewed](01-review-create.png)
 ![Resource Group Created](02-created-resource-group.png)
 ![Lock Added](03-added-rg-lock.png)
 ![RG Deletion Error](04-deletion-prevented.png)
