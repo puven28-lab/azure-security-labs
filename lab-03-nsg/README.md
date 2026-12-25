@@ -46,3 +46,5 @@ Cleanup in NSG is free and it gets deleted when RG is deleted on 23rd December
 2. A broad rules placed to early will shadow every rule below it.
 3. In productaion snet=app gets own NSG and Web application firewall to block web attacks.
 4. Swapping rule 100 and 200 would block SQL too and will cause outage.
+5. The warning texts shows the rule stops machines in my VNet from reaching snet-data.
+   
